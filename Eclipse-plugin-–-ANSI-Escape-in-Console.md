@@ -1,0 +1,1 @@
+[Eclipse Plugin](https://mihai-nita.net/2013/06/03/eclipse-plugin-ansi-in-console/)
